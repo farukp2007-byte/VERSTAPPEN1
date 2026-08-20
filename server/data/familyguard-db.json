@@ -1,0 +1,253 @@
+{
+  "users": [
+    {
+      "id": "user-parent",
+      "email": "parent@familyguard.com",
+      "passwordHash": "$2b$10$hXXdKzS2exiLF.PaNT5xfeVkor9WpsDfN2DUdvMzPXn9Hrcl7z2AW",
+      "role": "PARENT",
+      "name": "Sarah Mitchell",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150"
+    },
+    {
+      "id": "user-child",
+      "email": "child@familyguard.com",
+      "passwordHash": "$2b$10$Yb9bV.ScUSxPVERvtUWFju9GHBFwWc0.l/BFkxZGA0MVoMeFoqjFS",
+      "role": "CHILD",
+      "name": "Alex Mitchell",
+      "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150"
+    }
+  ],
+  "games": [
+    {
+      "id": "game-minecraft",
+      "title": "Minecraft",
+      "category": "Sandbox & Creative",
+      "icon": "Boxes",
+      "isLocked": false,
+      "isInstalled": true,
+      "maxDailyLimitMins": 120
+    },
+    {
+      "id": "game-fifa",
+      "title": "FIFA",
+      "category": "Sports & Racing",
+      "icon": "Trophy",
+      "isLocked": false,
+      "isInstalled": true,
+      "maxDailyLimitMins": 120
+    },
+    {
+      "id": "game-fortnite",
+      "title": "Fortnite",
+      "category": "Battle Royale",
+      "icon": "Crosshair",
+      "isLocked": false,
+      "isInstalled": true,
+      "maxDailyLimitMins": 120
+    },
+    {
+      "id": "game-roblox",
+      "title": "Roblox",
+      "category": "Creative & Social",
+      "icon": "Gamepad2",
+      "isLocked": false,
+      "isInstalled": true,
+      "maxDailyLimitMins": 120
+    },
+    {
+      "id": "game-pubg",
+      "title": "PUBG",
+      "category": "Tactical Shooter",
+      "icon": "Target",
+      "isLocked": false,
+      "isInstalled": true,
+      "maxDailyLimitMins": 120
+    },
+    {
+      "id": "game-amongus",
+      "title": "Among Us",
+      "category": "Party & Social",
+      "icon": "Users",
+      "isLocked": false,
+      "isInstalled": true,
+      "maxDailyLimitMins": 120
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess-1",
+      "userId": "user-child",
+      "gameId": "game-minecraft",
+      "gameTitle": "Minecraft",
+      "date": "2026-08-14",
+      "displayDate": "Aug 14",
+      "durationMinutes": 70,
+      "startTimeStr": "6:00 PM",
+      "startTimestamp": 1786710600000,
+      "isOutsideSchedule": false
+    },
+    {
+      "id": "sess-2",
+      "userId": "user-child",
+      "gameId": "game-fifa",
+      "gameTitle": "FIFA",
+      "date": "2026-08-15",
+      "displayDate": "Aug 15",
+      "durationMinutes": 45,
+      "startTimeStr": "6:15 PM",
+      "startTimestamp": 1786797900000,
+      "isOutsideSchedule": false
+    },
+    {
+      "id": "sess-3",
+      "userId": "user-child",
+      "gameId": "game-minecraft",
+      "gameTitle": "Minecraft",
+      "date": "2026-08-16",
+      "displayDate": "Aug 16",
+      "durationMinutes": 90,
+      "startTimeStr": "6:30 PM",
+      "startTimestamp": 1786885200000,
+      "isOutsideSchedule": false
+    },
+    {
+      "id": "sess-4",
+      "userId": "user-child",
+      "gameId": "game-minecraft",
+      "gameTitle": "Minecraft",
+      "date": "2026-08-17",
+      "displayDate": "Aug 17",
+      "durationMinutes": 80,
+      "startTimeStr": "6:00 PM",
+      "startTimestamp": 1786969800000,
+      "isOutsideSchedule": false
+    },
+    {
+      "id": "sess-5",
+      "userId": "user-child",
+      "gameId": "game-fifa",
+      "gameTitle": "FIFA",
+      "date": "2026-08-17",
+      "displayDate": "Aug 17",
+      "durationMinutes": 30,
+      "startTimeStr": "7:30 PM",
+      "startTimestamp": 1786975200000,
+      "isOutsideSchedule": true
+    },
+    {
+      "id": "sess-6",
+      "userId": "user-child",
+      "gameId": "game-minecraft",
+      "gameTitle": "Minecraft",
+      "date": "2026-08-18",
+      "displayDate": "Aug 18",
+      "durationMinutes": 105,
+      "startTimeStr": "6:15 PM",
+      "startTimestamp": 1787057100000,
+      "isOutsideSchedule": false
+    },
+    {
+      "id": "sess-7",
+      "userId": "user-child",
+      "gameId": "game-fortnite",
+      "gameTitle": "Fortnite",
+      "date": "2026-08-19",
+      "displayDate": "Aug 19",
+      "durationMinutes": 145,
+      "startTimeStr": "7:00 PM",
+      "startTimestamp": 1787146200000,
+      "isOutsideSchedule": true
+    },
+    {
+      "id": "sess-8",
+      "userId": "user-child",
+      "gameId": "game-minecraft",
+      "gameTitle": "Minecraft",
+      "date": "2026-08-20",
+      "displayDate": "Aug 20",
+      "durationMinutes": 102,
+      "startTimeStr": "6:10 PM",
+      "startTimestamp": 1787229600000,
+      "isOutsideSchedule": false
+    }
+  ],
+  "schedules": [
+    {
+      "id": "sch-1",
+      "name": "Weekday Schedule",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "type": "weekday",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "isEnabled": true
+    },
+    {
+      "id": "sch-2",
+      "name": "Weekend Morning",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "type": "weekend",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "isEnabled": true
+    },
+    {
+      "id": "sch-3",
+      "name": "Weekend Evening",
+      "days": [
+        "Sat",
+        "Sun"
+      ],
+      "type": "weekend",
+      "startTime": "17:00",
+      "endTime": "20:00",
+      "isEnabled": true
+    }
+  ],
+  "requests": [],
+  "extraTimeSessions": [],
+  "alerts": [
+    {
+      "id": "alt-1",
+      "title": "Schedule Violation Detected",
+      "message": "Fortnite was played outside allowed schedule on Aug 19.",
+      "type": "SCHEDULE_VIOLATION",
+      "severity": "high",
+      "date": "2026-08-19 19:00",
+      "isResolved": false,
+      "relatedId": "sess-7"
+    },
+    {
+      "id": "alt-2",
+      "title": "Daily Limit Exceeded",
+      "message": "Gaming session exceeded 2h daily limit on Aug 19.",
+      "type": "LIMIT_EXCEEDED",
+      "severity": "medium",
+      "date": "2026-08-19 19:25",
+      "isResolved": false
+    },
+    {
+      "id": "alt-3",
+      "title": "Weekly Gaming Increase",
+      "message": "Gaming time increased by 24% compared to previous week.",
+      "type": "USAGE_INCREASE",
+      "severity": "low",
+      "date": "2026-08-20 09:00",
+      "isResolved": true
+    }
+  ],
+  "settings": {
+    "simulatedTime": "18:10",
+    "simulatedDate": "2026-08-20",
+    "demoMode": true,
+    "dailyTimeLimitMins": 120
+  }
+}
